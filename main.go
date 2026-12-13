@@ -11,14 +11,14 @@ import(
 )
 
 type Movie struct{
-	Id string `json: "id"`
-	Name string `json: "name"`
-	Director *Director `json: "director"`
+	Id string `json:"id"`
+	Name string `json:"name"`
+	Director *Director `json:"director"`
 }
 
 type Director struct{
-	FirstName string `json: "firstname"`
-	LastName string `json: "lastname"`
+	FirstName string `json:"firstname"`
+	LastName string `json:"lastname"`
 }
 
 var Movies []Movie
